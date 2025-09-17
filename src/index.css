@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 213 31% 22%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 31% 22%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 31% 22%;
+
+    /* Careleya Brand Colors - Forest Green Theme */
+    --primary: 124 55% 18%;          /* Deep forest green */
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 60 9% 94%;          /* Light gray-green */
+    --secondary-foreground: 124 55% 18%;
+
+    --muted: 60 5% 96%;
+    --muted-foreground: 213 18% 46%;
+
+    --accent: 45 93% 58%;            /* Warm orange accent */
+    --accent-foreground: 213 31% 22%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 60 9% 91%;
+    --input: 60 9% 91%;
+    --ring: 124 55% 18%;
+
+    /* Success states for completed tasks */
+    --success: 123 46% 34%;
+    --success-foreground: 0 0% 98%;
+
+    /* Warning states for pending tasks */
+    --warning: 38 92% 50%;
+    --warning-foreground: 213 31% 22%;
+
+    /* Eco gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(124, 55%, 18%), hsl(123, 46%, 34%));
+    --gradient-accent: linear-gradient(135deg, hsl(45, 93%, 58%), hsl(38, 92%, 50%));
+    --gradient-subtle: linear-gradient(180deg, hsl(0, 0%, 100%), hsl(60, 5%, 96%));
+
+    /* Shadows with green tint */
+    --shadow-elegant: 0 10px 30px -10px hsl(124, 55%, 18%, 0.1);
+    --shadow-success: 0 4px 20px -4px hsl(123, 46%, 34%, 0.3);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 213 31% 12%;
+    --foreground: 60 9% 96%;
+
+    --card: 213 31% 14%;
+    --card-foreground: 60 9% 96%;
+
+    --popover: 213 31% 14%;
+    --popover-foreground: 60 9% 96%;
+
+    --primary: 123 46% 34%;
+    --primary-foreground: 0 0% 98%;
+
+    --secondary: 213 18% 20%;
+    --secondary-foreground: 60 9% 96%;
+
+    --muted: 213 18% 18%;
+    --muted-foreground: 60 5% 65%;
+
+    --accent: 45 93% 58%;
+    --accent-foreground: 213 31% 12%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 213 18% 20%;
+    --input: 213 18% 20%;
+    --ring: 123 46% 34%;
+
+    --success: 123 46% 34%;
+    --success-foreground: 0 0% 98%;
+
+    --warning: 45 93% 58%;
+    --warning-foreground: 213 31% 12%;
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 213 31% 10%;
+    --sidebar-foreground: 60 9% 94%;
+    --sidebar-primary: 123 46% 34%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 213 18% 16%;
+    --sidebar-accent-foreground: 60 9% 94%;
+    --sidebar-border: 213 18% 18%;
+    --sidebar-ring: 123 46% 34%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
